@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cartita loka</title>
+
+  <!-- Fuentes lindas -->
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-color: #fff;
+      --line-color: rgba(0, 0, 0, 0.07);
+      --accent-pink: #ffd8e8;
+      --accent-dark: #111;
+      --max-width: 700px;
+    }
+
+    body {
+      background: var(--bg-color);
+      background-image: 
+        repeating-linear-gradient(
+          to bottom,
+          transparent 0px,
+          transparent 34px,
+          var(--line-color) 34px,
+          var(--line-color) 35px
+        );
+      font-family: 'Inter', sans-serif;
+      color: var(--accent-dark);
+      margin: 0;
+      padding: 60px 20px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .carta {
+      position: relative;
+      background: rgba(255, 255, 255, 0.9);
+      border: 2px solid var(--accent-pink);
+      border-radius: 12px;
+      padding: 50px 40px;
+      max-width: var(--max-width);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+      overflow: hidden;
+    }
+
+    /* Doodles alrededor */
+    .carta::before,
+    .carta::after {
+      content: "✿";
+      position: absolute;
+      font-size: 30px;
+      color: #f7b6cf;
+      opacity: 0.7;
+    }
+
+    .carta::before {
+      top: 20px;
+      left: 20px;
+      content: "🌸";
+    }
+
+    .carta::after {
+      bottom: 20px;
+      right: 30px;
+      content: "⭐";
+    }
+
+    .doodles {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+
+    .doodles span {
+      position: absolute;
+      font-size: 22px;
+      opacity: 0.6;
+    }
+
+    .doodles span:nth-child(1) { top: 10%; left: 10%; content: "⭐"; color: #f9a1c2; }
+    .doodles span:nth-child(2) { top: 85%; left: 15%; color: #f6bcd9; }
+    .doodles span:nth-child(3) { top: 20%; right: 10%; color: #ffc2de; }
+    .doodles span:nth-child(4) { bottom: 15%; right: 15%; color: #f7bde5; }
+
+    h1 {
+      text-align: center;
+      font-family: 'Dancing Script', cursive;
+      font-size: 42px;
+      color: var(--accent-dark);
+      margin-top: 0;
+      margin-bottom: 24px;
+      letter-spacing: 1px;
+    }
+
+    .texto {
+      font-size: 18px;
+      line-height: 1.7;
+      white-space: pre-wrap;
+    }
+
+    .editable {
+      display: block;
+      min-height: 30px;
+      margin: 14px 0;
+      outline: none;
+      border: none;
+      background: transparent;
+      padding: 4px 6px;
+      border-bottom: 1px dashed rgba(0,0,0,0.15);
+      font-size: 18px;
+    }
+
+    .editable:empty::before {
+      content: attr(data-placeholder);
+      color: rgba(0, 0, 0, 0.3);
+      font-style: italic;
+    }
+
+    .firma {
+      margin-top: 40px;
+      text-align: right;
+      font-family: 'Dancing Script', cursive;
+      font-size: 28px;
+      color: var(--accent-dark);
+    }
+
+  </style>
+</head>
+<body>
+  <div class="carta">
+    <div class="doodles">
+      <span>🌸</span>
+      <span>⭐</span>
+      <span>🌼</span>
+      <span>⭐</span>
+    </div>
+
+    <h1>Cartita Loka</h1>
+
+    <div class="texto">
+      <div class="editable" contenteditable="true" data-placeholder="Holi bb"></div>
+
+      <div class="editable" contenteditable="true" data-placeholder="No te voy a mentir para decirte que no hay intenciones detras de esta carta,
+      pues claro que los hay, uno de ellos es simplemente es hacerte sonreir un ratito, mientras que el otro motivo es dejarte en claro lo mucho
+      que te quiero y lo dedicado que estoy en ganarme tu amor."></div>
+
+      <div class="editable" contenteditable="true" data-placeholder="Antes de que pienses cualquier cosa, quiero que sepas que no es para hacerme
+      ilusiones ni nada por el estilo, sé bien mis probabilidades y tu situación emocional actual, tambien sé que tienes muy en cuenta que estoy
+      dispuesto y totalmente disponible para ti, pues es de las pocas cosas que jamás eh dudado en estos 7/8 meses que llevamos hablando de manera
+      entre muchas comillas quedando. Siempre que me sentía incomodo con algo, solo bastaba preguntarte que es lo que pasaba realmente para que se me
+      quitara esa duda con tu respuesta, pero genuinamente ahora no importa cuantas preguntas o indirectas te haga, simplemente no logro quedarme seguro
+      de otra cosa mas que no lo sientes de la misma manera, no por que no quieras, no por que no me quieras, simplemente por que no puedes hacerlo,
+      y eso está bien!... para ti, pasaste por cosas muy dificiles, cosas que a cualquiera lo pondrían en un estrés enorme y no te culpo de nada ni quiero
+      presionarte a nada ahora, lo que menos quiero es volverme una carga mas, un problema más que te afecte y te ponga peor, pero asi como me la eh pasadp
+      increíble a tu lado no solo estos 7/8 meses, tambien en los 2 años que pasamos como amigos, pronto tendremos que tomar deciciones que afectarán de buena
+      o mala manera el resto de nuestras vidas, decidir una carrera y universidad, pero sobre todo, donde lo estudiaremos, tu bien sabes lo mucho que
+      me gustaría estudiar a tu lado nuevamente pero no se si realmente quiero o deba elegir usando el corazon y no el cerebro, no es cualquier
+      decición, definirá nuestro futuros y no solo la cuidad donde viviremos unos años, por eso mismo estaba tan nervioso de que te fueras a morelia,
+      dejando de lado las universidades, como le hariamos para vernos? como disfrutariamos del otro si estabamos a kilometros de distancia? como 
+      podriamos mostrarnos lo mucho que nos queriamos sin contacto físico? ni a ti ni a mi nos gusta la idea de la relación a distancia, a ti por preferencias
+      y gustos, a mi por traumas y por la inseguridad que eso conlleva, tambien por eso me disgustó la idea de dejarnos de hablar si todo esto me 
+      afectaba tanto, entre muchisimas comillas, por que lo unico que me duele y me dolía era pensar que no lo sientes con la misma intensidad, que la 
+      idea una vida a mi lado no te mueve de la misma manera que lo hace conmigo, si hay algo que más me castra o enoja de todo esto es que me llenaste la cabeza
+      con la idea de que yo le ganaba a ya sabemos quien en todo, pero era mentira, si hay algo en lo que me ganó, yo jamás pude enamorarte de esa manera,
+      yo no te hice querer ser sensible y demostrar tu cariño con obseción, mucho menos te hice hacerte esas ilusiones de una boda o una vida como sé que 
+      sentiste con el aunque sea por un momento, me dolió tambien ver que todos esos momentos que para mi fueron super especiales para ti fueron comunes y
+      donde decidiste darme un poco de ti para no dejarme solo en esta relacion, me sentí vacío y solo por días, pero tampoco te culpo por eso, no puedo 
+      obligarte a sentir ni dar nada que claramente no quieres, sientes o te nace darme."></div>
+
+      <div class="editable" contenteditable="true" data-placeholder="Por eso mismo me preocupa tanto que será de nosotros en el futuro, si es que
+      hay un nosotros, claro, la simple idea de perderte me vuelve totalmente loco, jamás sentí algo tan puro y hermoso pero al mismo tiempo tan tormentoso
+      y abrumador, todos esperan que me aleje y siga con mi vida como si fueras una persona terrible, lo cual repito, no lo eres, eres la niña más preciosa,
+      carismática, empática, graciosa y humilde que jamás eh conocido, pero aveces quisiera ver los mismo pensamientos salir de tu boca de vez en cuando, 
+      creo que solo me aburre desgastarme diciendote lo hermosa que eres y recibir un sticker de vuelta, me conoces, sabes que moveria mar y tierra por ti,
+      que sería capaz de estudiar en morelia por ti, capaz de buscarte por cada casa de morelia si no tengo tu dirección, amaría pasar una vida a tu lado,
+      puedo modificar mi futuro y moldearlo a lo que más me acerque a ti, incluso viajar de vez en cuando para verte, pero tamnbien necesito ver un poco
+      de reciprocidad, saber que me esperarías con ganas de verme, recibirme con actos equivalentes a las cosas que sacrificaría para estar contigo adaptadas
+      a tus posibilidades, por que jamás te pediría regalos tan caros como los que te doy o algo por el estilo, pero sabes bien que hasta con una picafresa
+      me conformo, un dibujo o hasta un simple beso."></div>
+
+      <div class="editable" contenteditable="true" data-placeholder="El objetivo de esta carta no es echarte en cara nada, es mostrarte todo lo que estoy 
+      dispuesto que estoy de darte de mi si tan solo algun día logramos ser algo, los regalos que te eh dado serían solo el inicio de una misión de llenar tu cuarto
+      de peluches, ramos y cartas, llenar tu estomago de la comida que siempre quisiste comer, tus oidos de las palabras y frases que nadie jamás de dirá,
+      tu rostro de los besos y caricias más tiernos que podrían existir, de cubrir tus miedos y inseguridades con confianza y amor, pero sobre todo, de llenar
+      tu corazón del amor más puro, respetuoso y bello que podrías imaginar, yo quiero absolutamente TODO contigo, compartir fracasos y victorias, 
+      compartir días, tardes, noches, semanas, meses y años, compartir risas y hermosos momentos, pero sobre todo, compartir una vida juntos, una donde
+      no tendrás que preocuparte jamás de volver a sufrir el mismo dolor que te causó el, en eso si le gano :D. No puedo simplemente hacerte quererme y ya, no solo llegaré con un cartel y flores a tu casa
+      esperando que digas que si, aún somos jovenes y tenemos una vida para pensar las cosas, no puedo prometerte esperarte para siempre y si necesitas demasiado
+      tiempo, siempre podemos darnos un tiempo... pero prometeme que seré el primero al que buscarás en cuanto estés lista, es más, no necesitas prometermelo, 
+      de una vez voy apartando mi lugarcito >:D, te amo millones y lo sabes, jamás dudes de eso."></div>
+
+
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll('[contenteditable="true"]').forEach(el => {
+      el.addEventListener('input', () => {
+        if (el.textContent.trim() === '') el.innerHTML = '';
+      });
+      el.addEventListener('paste', e => {
+        e.preventDefault();
+        const text = (e.clipboardData || window.clipboardData).getData('text/plain');
+        document.execCommand('insertText', false, text);
+      });
+    });
+  </script>
+</body>
+</html>
